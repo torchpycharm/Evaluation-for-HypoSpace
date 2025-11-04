@@ -19,7 +19,7 @@
 
 ## 📖 Project Overview
 
-This project extends the [**HypoSpace**](https://github.com/torchpycharm/Evaluation-for-HypoSpace) framework to further explore **Large Language Model (LLM)** performance in **underdetermined scientific reasoning** tasks.
+This project extends the [**HypoSpace**](https://github.com/CTT-Pavilion/_HypoSpace) framework to further explore **Large Language Model (LLM)** performance in **underdetermined scientific reasoning** tasks.
 
 In scientific settings, multiple distinct hypotheses can often explain the same set of observations.  
 While HypoSpace evaluates how LLMs generate *sets* of hypotheses (not single answers), our work focuses on **enhancing the diversity and coverage** of generated hypotheses through **prompt optimization** and **quantitative analysis**.
@@ -30,6 +30,7 @@ While HypoSpace evaluates how LLMs generate *sets* of hypotheses (not single ans
 
 ## 🧩 Repository Structure
 
+```
 📦 Project Root
 │
 ├── 3d/ → 3D Voxel Reconstruction Domain
@@ -39,5 +40,6 @@ While HypoSpace evaluates how LLMs generate *sets* of hypotheses (not single ans
 ├── analysis/ → Experimental result analysis, metric computation, and visualization
 ├── figs/ → Figures used for report and README
 └── scripts/ → Helper scripts for batch execution and data processing
+```
 
 ---
