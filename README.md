@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # 🔬 Enhancing LLM Hypothesis Generation in Underdetermined Scenarios: A HypoSpace-based Study
 
