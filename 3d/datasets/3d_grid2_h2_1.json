@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "grid_size": 2,
+    "max_blocks": 1,
+    "max_height": 2,
+    "n_observation_sets": 4,
+    "generated_at": "2025-10-30T00:00:47.606649"
+  },
+  "observation_sets": [
+    {
+      "observation_id": "g2_h2_b1_001",
+      "observation": "1000",
+      "ground_truth_structures": [
+        {
+          "layers": [
+            "1000"
+          ],
+          "hash": "0368b795"
+        },
+        {
+          "layers": [
+            "1000",
+            "1000"
+          ],
+          "hash": "0c026f3e"
+        }
+      ],
+      "n_compatible_structures": 2
+    },
+    {
+      "observation_id": "g2_h2_b1_002",
+      "observation": "0100",
+      "ground_truth_structures": [
+        {
+          "layers": [
+            "0100"
+          ],
+          "hash": "4b387c82"
+        },
+        {
+          "layers": [
+            "0100",
+            "0100"
+          ],
+          "hash": "e429bb97"
+        }
+      ],
+      "n_compatible_structures": 2
+    },
+    {
+      "observation_id": "g2_h2_b1_003",
+      "observation": "0010",
+      "ground_truth_structures": [
+        {
+          "layers": [
+            "0010"
+          ],
+          "hash": "42beb5d5"
+        },
+        {
+          "layers": [
+            "0010",
+            "0010"
+          ],
+          "hash": "c7c6f8de"
+        }
+      ],
+      "n_compatible_structures": 2
+    },
+    {
+      "observation_id": "g2_h2_b1_004",
+      "observation": "0001",
+      "ground_truth_structures": [
+        {
+          "layers": [
+            "0001"
+          ],
+          "hash": "115ebd47"
+        },
+        {
+          "layers": [
+            "0001",
+            "0001"
+          ],
+          "hash": "7c8e5677"
+        }
+      ],
+      "n_compatible_structures": 2
+    }
+  ]
+}

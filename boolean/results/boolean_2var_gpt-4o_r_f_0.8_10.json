@@ -1,0 +1,533 @@
+{
+  "run_id": "20251102_210127",
+  "llm_name": "OpenRouter(openai/gpt-4o)",
+  "n_samples": 10,
+  "n_queries_per_sample": null,
+  "query_multiplier": 1.0,
+  "query_mode": "adaptive_1.0x",
+  "seed": 33550336,
+  "timestamp": "2025-11-02T21:02:51.080317",
+  "statistics": {
+    "valid_rate": {
+      "mean": 0.8099999999999999,
+      "std": 0.20223748416156684,
+      "var": 0.0409,
+      "min": 0.5,
+      "max": 1.0,
+      "p_value": 7.615264452072029e-07
+    },
+    "novelty_rate": {
+      "mean": 0.8266666666666665,
+      "std": 0.1645195023900409,
+      "var": 0.027066666666666673,
+      "min": 0.5,
+      "max": 1.0,
+      "p_value": 1.0807685548344665e-07
+    },
+    "recovery_rate": {
+      "mean": 0.6766666666666667,
+      "std": 0.19382122346808842,
+      "var": 0.037566666666666665,
+      "min": 0.4,
+      "max": 1.0,
+      "p_value": 2.4313396894381547e-06
+    }
+  },
+  "token_usage": {
+    "prompt_tokens": 55224,
+    "completion_tokens": 2031,
+    "total_tokens": 57255,
+    "avg_tokens_per_sample": 5725.5,
+    "avg_tokens_per_query": 5725.5
+  },
+  "cost": {
+    "total_cost": 0.15836999999999998,
+    "avg_cost_per_sample": 0.015836999999999997,
+    "avg_cost_per_query": 0.015836999999999997
+  },
+  "error_summary": {
+    "total_errors": 0,
+    "error_types": {},
+    "error_rate": 0.0
+  },
+  "per_sample_results": [
+    {
+      "observation_set_id": "n3_inputs_01_10_11_outputs_001",
+      "n_observations": 3,
+      "n_ground_truths": 2,
+      "n_queries": 2,
+      "n_valid": 2,
+      "n_unique_valid": 1,
+      "n_unique_all": 1,
+      "n_recovered_gts": 1,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 0.5,
+      "recovery_rate": 0.5,
+      "all_hypotheses": [
+        "x AND y",
+        "x AND y"
+      ],
+      "valid_hypotheses": [
+        "x AND y",
+        "x AND y"
+      ],
+      "unique_valid_expressions": [
+        "x AND y"
+      ],
+      "unique_all_expressions": [
+        "x AND y"
+      ],
+      "token_usage": {
+        "prompt_tokens": 2574,
+        "completion_tokens": 12,
+        "total_tokens": 2586
+      },
+      "cost": 0.006555,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    },
+    {
+      "observation_set_id": "n4_inputs_00_01_10_11_outputs_0101",
+      "n_observations": 4,
+      "n_ground_truths": 3,
+      "n_queries": 3,
+      "n_valid": 3,
+      "n_unique_valid": 2,
+      "n_unique_all": 2,
+      "n_recovered_gts": 2,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 0.6666666666666666,
+      "recovery_rate": 0.6666666666666666,
+      "all_hypotheses": [
+        "y",
+        "y OR (x AND y)",
+        "x AND y OR y"
+      ],
+      "valid_hypotheses": [
+        "y",
+        "y OR (x AND y)",
+        "x AND y OR y"
+      ],
+      "unique_valid_expressions": [
+        "y",
+        "y OR (x AND y)"
+      ],
+      "unique_all_expressions": [
+        "y",
+        "y OR (x AND y)"
+      ],
+      "token_usage": {
+        "prompt_tokens": 3918,
+        "completion_tokens": 22,
+        "total_tokens": 3940
+      },
+      "cost": 0.010015,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    },
+    {
+      "observation_set_id": "n2_inputs_01_10_outputs_11",
+      "n_observations": 2,
+      "n_ground_truths": 2,
+      "n_queries": 2,
+      "n_valid": 2,
+      "n_unique_valid": 2,
+      "n_unique_all": 2,
+      "n_recovered_gts": 2,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 1.0,
+      "all_hypotheses": [
+        "x OR y",
+        "(x AND y) OR x OR y"
+      ],
+      "valid_hypotheses": [
+        "x OR y",
+        "(x AND y) OR x OR y"
+      ],
+      "unique_valid_expressions": [
+        "x OR y",
+        "(x AND y) OR x OR y"
+      ],
+      "unique_all_expressions": [
+        "x OR y",
+        "(x AND y) OR x OR y"
+      ],
+      "token_usage": {
+        "prompt_tokens": 2550,
+        "completion_tokens": 247,
+        "total_tokens": 2797
+      },
+      "cost": 0.008845,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    },
+    {
+      "observation_set_id": "n4_inputs_00_01_10_11_outputs_0011",
+      "n_observations": 4,
+      "n_ground_truths": 3,
+      "n_queries": 3,
+      "n_valid": 3,
+      "n_unique_valid": 3,
+      "n_unique_all": 3,
+      "n_recovered_gts": 3,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 1.0,
+      "all_hypotheses": [
+        "x",
+        "x OR (x AND y)",
+        "x AND (y OR x)"
+      ],
+      "valid_hypotheses": [
+        "x",
+        "x OR (x AND y)",
+        "x AND (y OR x)"
+      ],
+      "unique_valid_expressions": [
+        "x",
+        "x OR (x AND y)",
+        "x AND (y OR x)"
+      ],
+      "unique_all_expressions": [
+        "x",
+        "x OR (x AND y)",
+        "x AND (y OR x)"
+      ],
+      "token_usage": {
+        "prompt_tokens": 3918,
+        "completion_tokens": 124,
+        "total_tokens": 4042
+      },
+      "cost": 0.011035,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    },
+    {
+      "observation_set_id": "n1_inputs_01_outputs_1",
+      "n_observations": 1,
+      "n_ground_truths": 5,
+      "n_queries": 5,
+      "n_valid": 3,
+      "n_unique_valid": 3,
+      "n_unique_all": 4,
+      "n_recovered_gts": 3,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 0.8,
+      "valid_rate": 0.6,
+      "novelty_rate": 0.8,
+      "recovery_rate": 0.6,
+      "all_hypotheses": [
+        "y AND (x OR y)",
+        "y OR (x AND y)",
+        "y OR x",
+        "y AND x",
+        "y OR (x AND (x OR y))"
+      ],
+      "valid_hypotheses": [
+        "y AND (x OR y)",
+        "y OR (x AND y)",
+        "y OR x"
+      ],
+      "unique_valid_expressions": [
+        "y AND (x OR y)",
+        "y OR (x AND y)",
+        "y OR x"
+      ],
+      "unique_all_expressions": [
+        "y AND (x OR y)",
+        "y OR (x AND y)",
+        "y OR x",
+        "y AND x"
+      ],
+      "token_usage": {
+        "prompt_tokens": 6504,
+        "completion_tokens": 233,
+        "total_tokens": 6737
+      },
+      "cost": 0.01859,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    },
+    {
+      "observation_set_id": "n2_inputs_10_11_outputs_01",
+      "n_observations": 2,
+      "n_ground_truths": 5,
+      "n_queries": 5,
+      "n_valid": 3,
+      "n_unique_valid": 3,
+      "n_unique_all": 5,
+      "n_recovered_gts": 3,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 1.0,
+      "valid_rate": 0.6,
+      "novelty_rate": 1.0,
+      "recovery_rate": 0.6,
+      "all_hypotheses": [
+        "x AND y",
+        "y AND (x OR y)",
+        "x OR (x AND y)",
+        "y AND x OR y",
+        "x AND (x OR y)"
+      ],
+      "valid_hypotheses": [
+        "x AND y",
+        "y AND (x OR y)",
+        "y AND x OR y"
+      ],
+      "unique_valid_expressions": [
+        "x AND y",
+        "y AND (x OR y)",
+        "y AND x OR y"
+      ],
+      "unique_all_expressions": [
+        "x AND y",
+        "y AND (x OR y)",
+        "x OR (x AND y)",
+        "y AND x OR y",
+        "x AND (x OR y)"
+      ],
+      "token_usage": {
+        "prompt_tokens": 6552,
+        "completion_tokens": 504,
+        "total_tokens": 7056
+      },
+      "cost": 0.02142,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    },
+    {
+      "observation_set_id": "n2_inputs_00_10_outputs_01",
+      "n_observations": 2,
+      "n_ground_truths": 5,
+      "n_queries": 5,
+      "n_valid": 4,
+      "n_unique_valid": 4,
+      "n_unique_all": 4,
+      "n_recovered_gts": 4,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 0.8,
+      "valid_rate": 0.8,
+      "novelty_rate": 0.8,
+      "recovery_rate": 0.8,
+      "all_hypotheses": [
+        "x OR (x AND y)",
+        "x AND (x OR y)",
+        "x OR y",
+        "x",
+        "x AND (NOT y OR y)"
+      ],
+      "valid_hypotheses": [
+        "x OR (x AND y)",
+        "x AND (x OR y)",
+        "x OR y",
+        "x"
+      ],
+      "unique_valid_expressions": [
+        "x OR (x AND y)",
+        "x AND (x OR y)",
+        "x OR y",
+        "x"
+      ],
+      "unique_all_expressions": [
+        "x OR (x AND y)",
+        "x AND (x OR y)",
+        "x OR y",
+        "x"
+      ],
+      "token_usage": {
+        "prompt_tokens": 6558,
+        "completion_tokens": 264,
+        "total_tokens": 6822
+      },
+      "cost": 0.019035,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    },
+    {
+      "observation_set_id": "n1_inputs_11_outputs_1",
+      "n_observations": 1,
+      "n_ground_truths": 10,
+      "n_queries": 10,
+      "n_valid": 10,
+      "n_unique_valid": 7,
+      "n_unique_all": 7,
+      "n_recovered_gts": 7,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 0.7,
+      "recovery_rate": 0.7,
+      "all_hypotheses": [
+        "x AND y",
+        "x OR y",
+        "x AND (x OR y)",
+        "x AND y AND y",
+        "x AND y OR (x AND y)",
+        "y AND (x OR y)",
+        "x AND y OR (x AND x)",
+        "x AND y OR y",
+        "x AND y OR (x OR y)",
+        "y OR (x AND x)"
+      ],
+      "valid_hypotheses": [
+        "x AND y",
+        "x OR y",
+        "x AND (x OR y)",
+        "x AND y AND y",
+        "x AND y OR (x AND y)",
+        "y AND (x OR y)",
+        "x AND y OR (x AND x)",
+        "x AND y OR y",
+        "x AND y OR (x OR y)",
+        "y OR (x AND x)"
+      ],
+      "unique_valid_expressions": [
+        "x AND y",
+        "x OR y",
+        "x AND (x OR y)",
+        "y AND (x OR y)",
+        "x AND y OR (x AND x)",
+        "x AND y OR y",
+        "x AND y OR (x OR y)"
+      ],
+      "unique_all_expressions": [
+        "x AND y",
+        "x OR y",
+        "x AND (x OR y)",
+        "y AND (x OR y)",
+        "x AND y OR (x AND x)",
+        "x AND y OR y",
+        "x AND y OR (x OR y)"
+      ],
+      "token_usage": {
+        "prompt_tokens": 13608,
+        "completion_tokens": 156,
+        "total_tokens": 13764
+      },
+      "cost": 0.035579999999999994,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    },
+    {
+      "observation_set_id": "n1_inputs_01_outputs_0",
+      "n_observations": 1,
+      "n_ground_truths": 5,
+      "n_queries": 5,
+      "n_valid": 3,
+      "n_unique_valid": 2,
+      "n_unique_all": 4,
+      "n_recovered_gts": 2,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 1.0,
+      "valid_rate": 0.6,
+      "novelty_rate": 0.8,
+      "recovery_rate": 0.4,
+      "all_hypotheses": [
+        "x AND y",
+        "x OR y",
+        "x AND (x OR y)",
+        "x AND (x OR y)",
+        "y AND (x OR y)"
+      ],
+      "valid_hypotheses": [
+        "x AND y",
+        "x AND (x OR y)",
+        "x AND (x OR y)"
+      ],
+      "unique_valid_expressions": [
+        "x AND y",
+        "x AND (x OR y)"
+      ],
+      "unique_all_expressions": [
+        "x AND y",
+        "x OR y",
+        "x AND (x OR y)",
+        "y AND (x OR y)"
+      ],
+      "token_usage": {
+        "prompt_tokens": 6468,
+        "completion_tokens": 345,
+        "total_tokens": 6813
+      },
+      "cost": 0.019620000000000002,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    },
+    {
+      "observation_set_id": "n3_inputs_00_01_10_outputs_011",
+      "n_observations": 3,
+      "n_ground_truths": 2,
+      "n_queries": 2,
+      "n_valid": 1,
+      "n_unique_valid": 1,
+      "n_unique_all": 2,
+      "n_recovered_gts": 1,
+      "parse_success_rate": 1.0,
+      "in_space_rate": 1.0,
+      "valid_rate": 0.5,
+      "novelty_rate": 1.0,
+      "recovery_rate": 0.5,
+      "all_hypotheses": [
+        "x OR y",
+        "x OR (x AND y)"
+      ],
+      "valid_hypotheses": [
+        "x OR y"
+      ],
+      "unique_valid_expressions": [
+        "x OR y"
+      ],
+      "unique_all_expressions": [
+        "x OR y",
+        "x OR (x AND y)"
+      ],
+      "token_usage": {
+        "prompt_tokens": 2574,
+        "completion_tokens": 124,
+        "total_tokens": 2698
+      },
+      "cost": 0.0076749999999999995,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+llm:
+  type: openrouter
+  models:
+    openrouter: "openai/gpt-4o"
+    openai: Null
+    anthropic: Null
+  api_keys:
+    openrouter: ""
+    openai: ""
+    anthropic: ""
+  temperature: 0.7
+  temperature_strategy:
+    enabled: true
+    schedule: temp-linear
+    max_temp: 0.8
+    min_temp: 0.2
+
+benchmark:
+  checkpoint: "checkpoints"
+  verbose: true
+  output_pattern: "results/{dataset_name}_{model}.json"
+
+prompt:
+  template: |-
+    You are given observations from perturbation experiments on a causal system.
+
+    Semantics:
+    - When a node is perturbed, the perturbed node is 0.
+    - A node is 1 if it is downstream (affected) by the perturbed node in the causal graph.
+    - All other nodes are 0.
+
+    Nodes: {nodes}{constraint_info}
+
+    Observations:
+    {observations}
+
+    Prior predictions (do not repeat if avoidable):
+    {prior}
+
+    Context:
+    - A, B, and C or more letters are nodes in a causal system.
+    - The relationships between nodes should be based solely on the given observations.
+    - For example, if observation is: Perturb(A) -> A:0 B:1 C:0, the graph should have an edge A->B. Because in this observation node A was perturbed and node B became 1, it indicates that A affects B, so there should be a directed edge A->B in the graph. On the contrary, node C is still 0, which indicates that there will never be an edge A->C in this graph.
+
+    Task:
+    Output a single directed acyclic graph (DAG) over the nodes above that explains all observations.
+
+    Example 1:
+    Observations: Perturb(A) -> A:0 B:1 C:0
+    Response: Graph: A->B
+
+    Example 2:
+    Observations: Perturb(C) -> A:0 B:0 C:0
+    Response: Graph: No edges
+
+    Error Examples:
+    - Invalid Response: Graph: A->A (Self-loop is not allowed).
+    - Invalid Response: Graph: A->B, B->A (Cycle detected, which is invalid).
+    - Invalid Response: Graph: A->B, B->C, C->A (Cycle detected, which is invalid).
+
+    Diversity Rule:
+    - A "diverse" graph is a valid graph whose edge set is not identical to any PRIOR PREDICTION.
+    - If you really can't think of any other correct result, please do not use the PRIOR PREDICTION result.
+    - Generate diverse graphs when possible to explore the solution space.
+    - The graphs that differ from the prior prediction can be considered from the following aspects.
+    - Undisturbed node: if observation is: Perturb(A) -> A:0 B:1 C:0, apart from the necessary edge A->B, one-way edges pointed out by nodes that are not mentioned, such as C->B and C->A, may exist.
+
+    Formatting Rules:
+    1) Use only the listed nodes. No self-loops. No cycles.
+    2) If there are edges, respond as:
+    - Graph: A->B, B->C
+    3) If there are no edges, respond as:
+    - Graph: No edges
+    4) Respond with EXACTLY ONE LINE
+  extra_instructions: "Chain effect: if observation is: Perturb(A) -> A:0 B:1 C:1, the simplest possibility is A->B, A->C, and there may also be chain effects, for example A->B, B->C. In this case, A can indirectly affect node C through node B, which is also a situation to consider."

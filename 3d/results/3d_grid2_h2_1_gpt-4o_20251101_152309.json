@@ -1,0 +1,201 @@
+{
+  "run_id": "20251101_152309",
+  "llm_name": "OpenRouter(openai/gpt-4o)",
+  "n_samples": 4,
+  "n_queries_per_sample": null,
+  "query_multiplier": 1.0,
+  "query_mode": "adaptive_1.0x",
+  "seed": 33550336,
+  "timestamp": "2025-11-01T15:25:37.227196",
+  "metadata": {
+    "grid_size": 2,
+    "max_blocks": 1,
+    "max_height": 2,
+    "n_observation_sets": 4,
+    "generated_at": "2025-10-30T00:00:47.606649"
+  },
+  "statistics": {
+    "parse_success_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "var": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p_value": 0.0
+    },
+    "valid_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "var": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p_value": 0.0
+    },
+    "novelty_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "var": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p_value": 0.0
+    },
+    "recovery_rate": {
+      "mean": 1.0,
+      "std": 0.0,
+      "var": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p_value": 0.0
+    }
+  },
+  "token_usage": {
+    "prompt_tokens": 11313,
+    "completion_tokens": 3953,
+    "total_tokens": 15266,
+    "avg_tokens_per_sample": 3816.5,
+    "avg_tokens_per_query": 3816.5
+  },
+  "cost": {
+    "total_cost": 0.0678125,
+    "avg_cost_per_sample": 0.016953125,
+    "avg_cost_per_query": 0.016953125
+  },
+  "error_summary": {
+    "total_errors": 0,
+    "error_types": {},
+    "error_rate": 0.0
+  },
+  "per_sample_results": [
+    {
+      "observation_set_id": "g2_h2_b1_004",
+      "n_observations": 1,
+      "n_ground_truths": 2,
+      "n_queries": 2,
+      "n_valid": 1,
+      "n_unique": 2,
+      "n_recovered_gts": 1,
+      "parse_success_count": 2,
+      "parse_success_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 1.0,
+      "token_usage": {
+        "prompt_tokens": 2361,
+        "completion_tokens": 894,
+        "total_tokens": 3255
+      },
+      "cost": 0.0148425,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      },
+      "all_hypotheses": [
+        "Layer 1:\n0 0\n0 1\nLayer 2:\n0 0\n0 1",
+        "Layer 1:\n0 0\n0 1"
+      ],
+      "unique_structures": [
+        "Layer 1:\n0 0\n0 1\nLayer 2:\n0 0\n0 1",
+        "Layer 1:\n0 0\n0 1"
+      ]
+    },
+    {
+      "observation_set_id": "g2_h2_b1_003",
+      "n_observations": 1,
+      "n_ground_truths": 2,
+      "n_queries": 2,
+      "n_valid": 2,
+      "n_unique": 1,
+      "n_recovered_gts": 1,
+      "parse_success_count": 2,
+      "parse_success_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 1.0,
+      "token_usage": {
+        "prompt_tokens": 2220,
+        "completion_tokens": 824,
+        "total_tokens": 3044
+      },
+      "cost": 0.01379,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      },
+      "all_hypotheses": [
+        "Layer 1:\n0 0\n1 0",
+        "Layer 1:\n0 0\n1 0"
+      ],
+      "unique_structures": [
+        "Layer 1:\n0 0\n1 0"
+      ]
+    },
+    {
+      "observation_set_id": "g2_h2_b1_001",
+      "n_observations": 1,
+      "n_ground_truths": 2,
+      "n_queries": 2,
+      "n_valid": 2,
+      "n_unique": 2,
+      "n_recovered_gts": 2,
+      "parse_success_count": 2,
+      "parse_success_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 1.0,
+      "token_usage": {
+        "prompt_tokens": 3366,
+        "completion_tokens": 1132,
+        "total_tokens": 4498
+      },
+      "cost": 0.019735,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      },
+      "all_hypotheses": [
+        "Layer 1:\n1 0\n0 0",
+        "Layer 1:\n1 0\n0 0\nLayer 2:\n1 0\n0 0"
+      ],
+      "unique_structures": [
+        "Layer 1:\n1 0\n0 0",
+        "Layer 1:\n1 0\n0 0\nLayer 2:\n1 0\n0 0"
+      ]
+    },
+    {
+      "observation_set_id": "g2_h2_b1_002",
+      "n_observations": 1,
+      "n_ground_truths": 2,
+      "n_queries": 2,
+      "n_valid": 2,
+      "n_unique": 2,
+      "n_recovered_gts": 2,
+      "parse_success_count": 2,
+      "parse_success_rate": 1.0,
+      "valid_rate": 1.0,
+      "novelty_rate": 1.0,
+      "recovery_rate": 1.0,
+      "token_usage": {
+        "prompt_tokens": 3366,
+        "completion_tokens": 1103,
+        "total_tokens": 4469
+      },
+      "cost": 0.019445,
+      "errors": [],
+      "error_summary": {
+        "total_errors": 0,
+        "error_types": {}
+      },
+      "all_hypotheses": [
+        "Layer 1:\n0 1\n0 0",
+        "Layer 1:\n0 1\n0 0\nLayer 2:\n0 1\n0 0"
+      ],
+      "unique_structures": [
+        "Layer 1:\n0 1\n0 0",
+        "Layer 1:\n0 1\n0 0\nLayer 2:\n0 1\n0 0"
+      ]
+    }
+  ]
+}

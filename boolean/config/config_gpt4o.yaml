@@ -1,0 +1,19 @@
+llm:
+  type: openrouter
+  models:
+    openrouter: "openai/gpt-4o"
+    #openrouter: "deepseek/deepseek-r1"
+    #openrouter: "meta-llama/llama-3.3-8b-instruct:free"
+    openai: Null
+    anthropic: Null
+  api_keys:
+    openrouter: ""
+    openai: ""
+    anthropic: ""
+  temperature: 0.8
+
+benchmark:
+  checkpoint: "checkpoints"
+  verbose: true
+  output_pattern: "results/{dataset_name}_{model}.json"
+
